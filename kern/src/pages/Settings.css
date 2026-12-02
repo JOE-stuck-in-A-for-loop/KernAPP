@@ -3,7 +3,7 @@
     width: 90vw;
     height: 90vh;
     margin: auto;
-    padding: 28px;
+    padding: 10px 5px 0px 5px;
     overflow: auto;
 
     border: 0;
@@ -12,9 +12,10 @@
     color: #242424;
     box-shadow: 0 16px 60px rgb(0 0 0 /18%);
 
+    user-select: none;
 }
 
-.settings-dialog ::backdrop{
+.settings-dialog::backdrop{
     background: rgb(20 24 32 / 14%);
     backdrop-filter: blur(6px);
 }
@@ -23,6 +24,8 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    width: 100%;
+    height: 5%;
 }
 
 .settings-header h1{

@@ -21,7 +21,7 @@ function TaskComposer() {
                     transition: background-color 0.3s ease;
                 }
                 button:hover {
-                    background-color: #adcac5;
+                    background-color: #d3dfdd;
                 }
              `}</style>
             <h1 style={{textAlign: 'center', marginTop: '20px'}}>

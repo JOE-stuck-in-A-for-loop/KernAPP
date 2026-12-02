@@ -13,3 +13,8 @@ body, html {
     -webkit-font-smoothing: antialiased; 
     -moz-osx-font-smoothing: grayscale;
 }
+
+button:active {
+    background-color: #6aeeb5 !important;
+    transition: none;
+}
