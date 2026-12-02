@@ -1,7 +1,7 @@
 
 
 const styles = {
-    background: 'linear-gradient(to right, #1e3c72, #ffffff)',
+    background: 'linear-gradient(to right, var(--accent), #ffffff)',
     
     width: '18vw',
     height: '100vh',
